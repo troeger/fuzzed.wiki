@@ -2,8 +2,5 @@ Welcome to the FuzzEd Wiki!
 
 ### Interesting pages for (potential) developers 
 
-FrontendFactoryConcept
+* The JavaScript frontend code relies on a special [[factory concept|FrontendFactoryConcept]].
 
-### Interesting pages for (potential) users 
-
-APIDocumentation
