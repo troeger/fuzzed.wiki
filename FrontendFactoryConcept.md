@@ -1,6 +1,6 @@
 FuzzEd's client-side JavaScript code (everything in [FuzzEd/static/script](http://tbd)) uses [John Resig](https://github.com/jeresig)'s [Simple JavaScript Inheritance](http://ejohn.org/blog/simple-javascript-inheritance/) to simplify OOP and uses [require.js](http://requirejs.org/) for a modular design. Furthermore, it relies on a special class structure, which is enforced by a Factory class (see [factory.js](http://tbd)).
 
-Every diagram type FuzzEd implements starts off with a subclass of the abstract Editor ([editor.js](http://tbd)). The abstract Editor generally uses a Factory to create any instances of other classes (e.g. Graph, Node, ...) and so should everyone else.
+Every diagram type that FuzzEd implements starts off with a subclass of the abstract Editor ([editor.js](http://tbd)). The abstract Editor generally uses a Factory to create any instances of other classes (e.g. Graph, Node, ...) and so should everyone else.
 ```javascript 
 this.graph = Factory.create('Graph', json);
 ```
