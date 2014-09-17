@@ -2,6 +2,7 @@
 
 Interesting pages for (potential) developers 
 
+* For a fast start, please read the [[developer howto|DeveloperHowto]].
 * FuzzEd needs some static files to be generated. This is done through SCons, the according build targets
   are documented on a [[separate page|SConsTargets]]. 
 * The JavaScript frontend code relies on a special [[factory concept|FrontendFactoryConcept]] and uses some [[javascript libraries|JavaScriptLibraries]].
