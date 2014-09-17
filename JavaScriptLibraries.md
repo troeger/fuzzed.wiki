@@ -10,5 +10,5 @@
 
 **Libraries for JavaScript Unit Testing**
 * [Mocha](https://github.com/visionmedia/mocha) - overall framework we use for writing our JavaScript tests
-* [Chai jQuery](http://chaijs.com/plugins/chai-jquery) - extends Chai.js assertion library with jQuery specific assertions
+* [Chai jQuery](http://chaijs.com/plugins/chai-jquery) - extends the Chai.js assertion library with jQuery specific assertions
 * [Sinon.js](http://sinonjs.org/) - library for stubbing, mocking, faking ajax requests, ...
