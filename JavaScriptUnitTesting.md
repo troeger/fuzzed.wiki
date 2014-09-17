@@ -1,8 +1,7 @@
-
 # Location
 All resources related to testing the JavaScript client-side code can be found in `FuzzEd/tests/js-tests/`.
 The previously mentioned directory contains the following subdirectories:
-* `src` - contains the actual unit tests, as well as an html file, called (`test_tunner.html`) used for initialization of the testing environment, as well as execution of the unit tests
+* `src` - contains the actual unit test modules, as well as an html file, called (`test_tunner.html`) used for initialization of the testing environment, as well as execution of the unit tests modules
 * `lib` - contains libraries related to testing
 
 # Execution
