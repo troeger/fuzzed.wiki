@@ -1,6 +1,6 @@
 ## FuzzEd Architecture
 
-FuzzEd has some central architecture concept that have influence on code structure and documentation. We distinguish between the following main components:
+In FuzzEd, we distinguish between the following main components:
 
 * Client (folder `FuzzEd/static/script`): This is the JavaScript code running in the browser.
 * Frontend (folder `FuzzEd`): This is the Django web application, written in Python, which offers the web presence and API. It also maintains the central database.
