@@ -16,7 +16,7 @@ The Unit tests can be executed in the following two ways:
 For reasons of compatibility (between source code and testing code) and uniformity, unit tests are also defined as requirejs modules.
 When testing a source code module the related tests cases should be located in a module that has the same name like the source code module followed by `_tests`, as shown in the example below:
 * `FuzzEd/static/script/job.js` (source code module)
-* `FuzzEd/tests/js-tests/src/job_tests.js` (related testing module)
+* `FuzzEd/tests/js-tests/src/job_tests.js` (related unit test module)
 
 
 
