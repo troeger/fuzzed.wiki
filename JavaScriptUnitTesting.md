@@ -1,4 +1,3 @@
-
 ### Location
 All resources related to testing the JavaScript client-side code can be found in `FuzzEd/tests/js-tests/`.
 The previously mentioned directory contains the following subdirectories:
