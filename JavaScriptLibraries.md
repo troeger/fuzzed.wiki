@@ -9,6 +9,6 @@
 * [Highcharts](http://www.highcharts.com/) – interactive JavaScript charts; we use it to display analysis results
 
 **Libraries for JavaScript Unit Testing**
-[Mocha](https://github.com/visionmedia/mocha) - overall framework we use for writing our JavaScript tests
-[Chai jQuery](http://chaijs.com/plugins/chai-jquery) - extends Chai.js assertion library with jQuery specific assertions
-[Sinon.js](http://sinonjs.org/) - library for stubbing, mocking, faking ajax requests, ...
+* [Mocha](https://github.com/visionmedia/mocha) - overall framework we use for writing our JavaScript tests
+* [Chai jQuery](http://chaijs.com/plugins/chai-jquery) - extends Chai.js assertion library with jQuery specific assertions
+* [Sinon.js](http://sinonjs.org/) - library for stubbing, mocking, faking ajax requests, ...
