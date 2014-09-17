@@ -14,7 +14,7 @@ This will take significant time, since not only the VM is prepared, but also all
 When this was successful, the next step is to enter the VM and to run SCons for building all static parts of the project:
 
     vagrant ssh
-    scons .
+    scons frontend backend
 
 If this was successful, you can already start the Django development web server:
 
