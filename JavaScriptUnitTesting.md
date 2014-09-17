@@ -1,3 +1,7 @@
+
+
+
+
 ### Location
 All resources related to testing the JavaScript client-side code can be found in `FuzzEd/tests/js-tests/`.
 The previously mentioned directory contains the following subdirectories:
@@ -6,7 +10,7 @@ The previously mentioned directory contains the following subdirectories:
 
 ### Execution
 The Unit tests can be executed in the following two ways: 
-* 1. Open `test_tunner.html` in a browser
-* 2. Execute `scons run.js_tests` on the command line (execution `test_tunner.html` using the headless browser plugin `mocha-phantomjs`)
+* Open `test_tunner.html` in a browser
+* Execute `scons run.js_tests` on the command line (execution of `test_tunner.html` using the headless browser plugin `mocha-phantomjs`)
 
  
