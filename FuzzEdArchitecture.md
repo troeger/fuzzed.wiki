@@ -7,3 +7,5 @@ In FuzzEd, we distinguish between the following main components:
 * Backend (folder `backends`): This is a collection of services written in C++ and Python. They can execute compute-intense tasks (model analysis, model simulation, PDF rendering) for the frontend. The backend is expected to run on a separate machine.
 
 The frontend can be used without the backend part, which only disables the according functionalities in the web frontend. 
+
+![Architecture Overview](images/fuzzed_architecture.png)
