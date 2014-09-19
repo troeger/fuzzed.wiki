@@ -7,7 +7,7 @@ The previously mentioned directory contains the following subdirectories:
 # Execution
 The Unit tests can be executed in the following two ways: 
 * Open `test_tunner.html` in a browser
-* Execute `scons run.js_tests` on the command line (execution of `test_tunner.html` using the headless browser plugin `mocha-phantomjs`)
+* Execute `python manage.py test FuzzEd.tests.test_js` on the command line (execution of `test_tunner.html` using the headless browser plugin `mocha-phantomjs`)
 
 # Unit Test Conventions
 
