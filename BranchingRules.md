@@ -1,4 +1,4 @@
-# Branching Rules
+## Branching Rules
 
  * Everybody can commit to //default//, if the source code changes do not reflect a particular feature, such as documentation.
  * Breaking things are submitting heavy model changes in //default// is bad. Use a dedicated //feature// branch instead.
