@@ -5,7 +5,7 @@ Here are some links to get your instance of FuzzEd being registered as OAuth2 ap
 - Windows Live: https://account.live.com/developers/applications/create
 - Yahoo: https://developer.yahoo.com/apps/
 
-If you got all the the credentials, replace the file fuzzed/ansible/group_vars/all/oauth_secrets.yml with a file looking like this:
+If you got all the the credentials, replace the file fuzzed/ansible/roles/oauth/tasks/oauth_secrets.yml with a file looking like this:
 
     ---
     envvariables:
