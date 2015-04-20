@@ -51,3 +51,5 @@ In the Vagrantfile, uncomment the following lines, then re-provision:
 If you want to clutter your system with native tools for development, you can also run Ansible directly on your host to install all prerequisites:
 
     ansible-playbook -i ansible/inventories/local_dev ansible/site.yml 
+
+If this works for you, then feel free to continue with the SCons build steps described above. If not, please send us your Ansible task patches.
