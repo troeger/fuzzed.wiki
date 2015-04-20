@@ -21,7 +21,9 @@ If this was successful, you can already start the Django development web server:
 
     scons run.server
 
-From this point, you should be able to use the frontend on your machine. Use the URL http://vagrant.fuzzed.org:8000, which points to the local address of the Vagrant machine on your computer.
+From this point, you should be able to use the frontend on your machine. Use the URL http://vagrant.fuzzed.org:8000, which points to the local address of the Vagrant machine on your computer. 
+
+The start page should have a *Developer Login* link right below the OAuth login logos, which works without Internet connectivity.  The OAuth login logos are broken by default, since you need [[OAuth2 credentials|OAuth2Cred]] to be configured for that.
 
 With a second SSH login into the machine, you can also have analysis and simulation services available by running:
 
