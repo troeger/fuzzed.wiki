@@ -4,15 +4,13 @@ Thanks for being interested in this project. We would love to have you on-board.
 
 All active developers are on the central [mailing list](mailto:fuzzed@lists.nclmail.de). Don't hesitate to ask for help. We also organize Google Hangouts from time to time, just drop us a note if you want to be invited.
 
-The recommend development platform is [[Vagrant|https://www.vagrantup.com]] together with [[Ansible|http://www.ansible.com]]. Please make sure that both are installed and properly work on your machine. We also support Mac OS X as native development environment for the web application, if you prefer to not have virtual machines in use. In this case, you still need Ansible on your machine. 
+The recommend development platform is [[Vagrant|https://www.vagrantup.com]] together with [[Ansible|http://www.ansible.com]]. Please make sure that both are installed and properly work on your machine.  
 
 After cloning the repository, the first step is to setup the virtual machine for development:
 
     vagrant up
 
 This will take significant time, since not only the VM is prepared, but also all software dependencies are installed via [[Ansible|http://www.ansible.com/home]]. 
-
-Ansible will ask your for a passphrase. You will get this from the developers, so that you can rely on our OAuth credentials for logging in during development. 
 
 When this was successful, the next step is to enter the VM and to run SCons for building all static parts of the project:
 
@@ -23,7 +21,9 @@ If this was successful, you can already start the Django development web server:
 
     scons run.server
 
-From this point, you should be able to use the frontend on your machine. With a second SSH login into the machine, you can also have analysis and simulation services available by running:
+From this point, you should be able to use the frontend on your machine. Use the URL http://vagrant.fuzzed.org:8000, which points to the local address of the Vagrant machine on your computer.
+
+With a second SSH login into the machine, you can also have analysis and simulation services available by running:
 
     scons run.backend 
 
