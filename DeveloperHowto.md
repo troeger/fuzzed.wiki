@@ -45,4 +45,9 @@ In the Vagrantfile, uncomment the following lines, then re-provision:
 
     config.vm.customize ["modifyvm", :id, "--natdnshostresolver1", "on"]
     config.vm.customize ["modifyvm", :id, "--natdnsproxy1", "on"]
- 
+
+## Avoiding Vagrant
+
+If you want to clutter your system with native tools for development, you can also run Ansible directly on your host to install all prerequisites:
+
+    ansible-playbook -i ansible/inventories/local_dev ansible/site.yml 
