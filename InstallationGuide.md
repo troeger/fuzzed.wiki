@@ -25,3 +25,6 @@ The Ansible scripts currently lack support for an empty database installation. P
 
 Then re-run the Ansible deployment. And please file a bug, so that we can see that somebody is reading this ...
 
+### Help: The installation worked, but the Apache is not configured correctly.
+
+Make sure that your system has a correctly configured resolvable host name. The Ansible scripts rely on that.
