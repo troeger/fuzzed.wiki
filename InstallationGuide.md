@@ -1,10 +1,10 @@
 ## Installation on your production machines
 
-* We assume you got a running Vagrant with a development environment, and that you intend to deploy your own modified version of FuzzEd.
-* Perform the packaging of your version with `scons package`.
+* We assume you got a running Vagrant with a development environment (see [[DeveloperHowto]]), and that you intend to deploy your own modified version of FuzzEd.
+* Adjust the version number in `FuzzEd/__init__.py`, and perform the packaging of your version with `scons package`.
 * Create a file for your environment in `ansible/inventories/<envname>`. Check the `ansible/inventories/template` file for the correct syntax.
 * Store the host-specific settings in file `ansible/host_vars/<hostname>`. Check the `ansible/host_vars/template` file for an example.
-* Run `ansible-playbook -i ansible/inventories/<envname> ansible/production.yml`.
+* Run `ansible-playbook -i ansible/inventories/<envname> ansible/production.yml`. On request, enter the version number you have chosen at the beginning.
 
 Please note that the Ansible scripts are designed for an Ubuntu 12.04 LTS 32-bit installation. They are most likely to break on anything else.
 
