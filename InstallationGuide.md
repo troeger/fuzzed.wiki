@@ -1,9 +1,27 @@
-The installation is possible with Ansible:
+## Installation on your production machines
 
-* We assume you got a running Vagrant with a Dev environment.
+* We assume you got a running Vagrant with a development environment, and that you intend to deploy your own modified version of FuzzEd.
 * Perform the packaging of your version with `scons package`.
-* Create a file for your environment in ansible/inventories/<envname>. Check the ansible/inventories/template file for the correct syntax.
-* Drop the host-specific settings in file ansible/host_vars/<hostname>. Check the ansible/host_vars/template file for an example.
-* Run ansible-playbook -i ansible/inventories/<envname> ansible/production.yml.
+* Create a file for your environment in `ansible/inventories/<envname>`. Check the `ansible/inventories/template` file for the correct syntax.
+* Store the host-specific settings in file `ansible/host_vars/<hostname>`. Check the `ansible/host_vars/template` file for an example.
+* Run `ansible-playbook -i ansible/inventories/<envname> ansible/production.yml`.
 
-The Ansible scripts are designed for an Ubuntu 12.04 LTS 32-bit installation.
+Please note that the Ansible scripts are designed for an Ubuntu 12.04 LTS 32-bit installation. They are most likely to break on anything else.
+
+### Help: Why do I need all this? I just want to install my own copy ...
+
+Producing ready-to-install binary versions of FuzzEd is not our primary target, at least until somebody shows interest in that. Please contact us. We may be willing to produce Debian / Ubuntu packages on request.
+
+### Help: The installation is complaining during the database migration on a fresh system install.
+
+The Ansible scripts currently lack support for an empty database installation. Perform the following steps on the web host, assuming the paths from the template host_vars file:
+
+    source venv/bin/activate
+    export DJANGO_CONFIGURATION=Production
+    export FUZZED_SECRET_KEY=4711
+    cd www
+    ./manage.py makemigrations FuzzEd
+    ./manage.py migrate
+
+Then re-run the Ansible deployment. And please file a bug, so that we can see that somebody is reading this ...
+
