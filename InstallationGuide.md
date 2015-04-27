@@ -10,7 +10,7 @@ Please note that the Ansible scripts are designed for an Ubuntu 12.04 LTS 32-bit
 
 ### Help: Why do I need all this? I just want to install my own copy ...
 
-Producing ready-to-install binary versions of FuzzEd is not our primary target, at least until somebody shows interest in that. Please contact us. We may be willing to produce Debian / Ubuntu packages on request.
+Producing ready-to-install binary versions of FuzzEd is not our primary target, at least until somebody shows interest in that. Please contact us. We may be willing to produce ready-to-use virtual machines for you.
 
 ### Help: The installation is complaining during the database migration on a fresh system install.
 
