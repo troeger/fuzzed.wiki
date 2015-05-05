@@ -4,7 +4,11 @@ Thanks for being interested in this project. We would love to have you on-board.
 
 All active developers are on the central [mailing list](mailto:fuzzed@lists.nclmail.de). Don't hesitate to ask for help. We also organize Google Hangouts from time to time, just drop us a note if you want to be invited.
 
-The recommend development platform is [[Vagrant|https://www.vagrantup.com]] together with [[Ansible|http://www.ansible.com]]. Please make sure that both are installed and properly work on your machine.  
+All dependencies are installed with [[Ansible|http://www.ansible.com]]. Please make sure that it is installed on your local machine.  
+
+### Option 1: Ansible + Vagrant + VirtualEnv (recommended) 
+
+The recommend development platform is [[Vagrant|https://www.vagrantup.com]] together with Ansible. In this setup, you can develop both the fronted parts (FE) and backend parts (BE) of the project.
 
 After cloning the repository, the first step is to setup the virtual machine for development:
 
@@ -19,17 +23,35 @@ When this was successful, the next step is to enter the VM and to run SCons for 
 
 If this was successful, you can already start the Django development web server:
 
-    scons run.server
+    ./manage.py runserver
 
 From this point, you should be able to use the frontend on your machine. Use the URL http://vagrant.fuzzed.org:8000, which points to the local address of the Vagrant machine on your computer. 
-
-The start page should have a *Developer Login* link right below the OAuth login logos, which works without Internet connectivity.  The OAuth login logos are broken by default, since you need [[OAuth2 credentials|OAuth2Cred]] to be configured for that.
 
 With a second SSH login into the machine, you can also have analysis and simulation services available by running:
 
     scons run.backend 
 
 Please check the [[architecture|FuzzEdArchitecture]] description page for further details.
+
+### Option 2: Ansible + VirtualEnv  
+
+In this setup, you can only work on the fronted parts (FE), but don't need a virtual machine. We try to pollute your developer machine as less as possible by using VirtualEnv wherever it is possible.
+
+After cloning the repository, run the following command:
+
+    ansible-playbook -i ansible/inventories/localdev ansible/dev.yml 
+
+If the installation was finished, you need to prepare the environment before starting the Django Dev Server:
+
+    source ~/fuzzed_venv/bin/activate
+    export DJANGO_CONFIGURATION=Dev
+    ./manage.py runserver
+
+The setup steps are done automatically in the Vagrant option.
+
+### Login
+
+The start page should have a *Developer Login* link right below the OAuth login logos, which works without Internet connectivity.  The OAuth login logos are broken by default, since you need [[OAuth2 credentials|OAuth2Cred]] to be configured for that.
 
 ### Common problems
 
@@ -48,10 +70,8 @@ In the Vagrantfile, uncomment the following lines, then re-provision:
     config.vm.customize ["modifyvm", :id, "--natdnshostresolver1", "on"]
     config.vm.customize ["modifyvm", :id, "--natdnsproxy1", "on"]
 
-## Avoiding Vagrant
+**The Ansible installation of Python packages demands a SUDO passphrase !**
 
-If you want to clutter your system with native tools for development, you can also run Ansible directly on your host to install all prerequisites:
-
-    ansible-playbook -i ansible/inventories/local_dev ansible/dev.yml 
-
-If this works for you, then feel free to continue with the SCons build steps described above. If not, please send us your Ansible task patches.
+All Python packages are expected to work in a VirtualEnv, so a SUDO passphrase should not be needed.
+We saw this problem when using relative paths for the *virtualenvpath* variable, such as *./fuzzed_venv/*. 
+Try an absolute path here.
