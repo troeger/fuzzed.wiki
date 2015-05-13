@@ -53,6 +53,8 @@ The setup steps are done automatically in the Vagrant option.
 
 The start page should have a *Developer Login* link right below the OAuth login logos, which works without Internet connectivity.  The OAuth login logos are broken by default, since you need [[OAuth2 credentials|OAuth2Cred]] to be configured for that.
 
+If your working on a staging machine, a valid option is to get an OpenID from somewhere such as https://openid.stackexchange.com.
+
 ### Common problems
 
 **Vagrant has problems mounting the shared folders !**
