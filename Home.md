@@ -2,7 +2,7 @@
 
 Interesting pages for (potential) developers 
 
-* For a fast start, please read the [[developer howto|DeveloperHowto]] and the [[FuzzEd architecture|FuzzEdArchitecture]] overview page.
+* [[FuzzEd architecture|FuzzEdArchitecture]] overview 
 * FuzzEd needs some static files to be generated. This is done through SCons, the according build targets
   are documented on a [[separate page|SConsTargets]]. 
 * FuzzEd relies on social authentication, so you need to get your own [[OAuth2 credentials|OAuth2Cred]].
